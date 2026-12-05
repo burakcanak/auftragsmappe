@@ -1,7 +1,7 @@
 // Hält die Testversion auch ohne Netz startbereit (Keller, Bad ohne Empfang).
 // Netz zuerst: Mit Empfang kommt immer die neueste Fassung. Antwortet das Netz nicht binnen 2,5 Sekunden,
 // kommt die zuletzt geladene Fassung aus dem Zwischenspeicher. Vorlage für testversion-bauen.mjs.
-const FASSUNG = '0f046e06902c';   // ändert sich mit jeder Fassung, damit der Browser diese Datei neu einliest
+const FASSUNG = '2f17682d32e8';   // ändert sich mit jeder Fassung, damit der Browser diese Datei neu einliest
 const SPEICHER = 'mappe-test';
 const DATEIEN = ['./', 'index.html', 'daten.bin', 'manifest.webmanifest', 'symbol-180.png', 'symbol-192.png', 'symbol-512.png', 'symbol.svg'];
 
