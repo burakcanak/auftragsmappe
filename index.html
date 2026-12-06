@@ -10,6 +10,8 @@
 <meta name="apple-mobile-web-app-title" content="MCO Mappe">
 <meta name="format-detection" content="telephone=no">
 <link rel="manifest" href="manifest.webmanifest">
+<script>/* Büro-Link (?rolle=buero): eigene App „MCO Termine“ auf dem Home-Bildschirm */
+if(/[?&]rolle=buero/.test(location.search)){document.querySelector('link[rel="manifest"]').setAttribute('href','manifest-buero.webmanifest');document.querySelector('meta[name="apple-mobile-web-app-title"]').setAttribute('content','MCO Termine')}</script>
 <link rel="apple-touch-icon" href="symbol-180.png">
 <link rel="icon" type="image/svg+xml" href="symbol.svg">
 <title>Auftragsmappe</title>
@@ -57,7 +59,7 @@ button[disabled]{opacity:.6}
 <script>
 (function(){
 'use strict';
-var RUNDEN=600000, MERK='mappe-zugang';   /* Fassung cccb2f0db1e0 */
+var RUNDEN=600000, MERK='mappe-zugang';   /* Fassung 7c5e19c85a04 */
 var $=function(id){return document.getElementById(id)};
 var b64=function(u){var s='';for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s)};
 var unb64=function(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u};
